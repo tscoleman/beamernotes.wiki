@@ -1,11 +1,13 @@
 # Beamer Notes+Slides Summary
 This is a sample Beamer presentation that combines _Presentation Slides_ with _Textual Notes_ in a single file which can be printed as either
-* Presentation-ready Slides
-* * Slides Only
-* Notes + Slides
-* * Slides formatted, displayed, and demarcated
-* * Notes interlaced with slides
-* * All formatted for printing in a reasonably compact format
+
+**Presentation-ready Slides**
+* Slides Only
+
+**Notes + Slides**
+* Notes interlaced with slides
+* Slides formatted, displayed, and demarcated
+* All formatted for printing in a reasonably compact format
 ### Sample Output
 You can view the sample output in the two included pdfs:
 * Slides: _BeamerNotes_slides.pdf_
